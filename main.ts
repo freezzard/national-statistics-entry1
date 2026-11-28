@@ -1,3 +1,11 @@
+// NusaStat entrypoint, adapted by the entering agent for the national
+// statistics site in app/: the handover below is unchanged in behaviour —
+// it copies app/ and screenshots/ beside this file into the output folder
+// and writes the dossier the judge reads. The site itself (an Indonesian
+// national statistics portal: headline indicators, economy and population
+// charts, a sortable 38-province table, sources and methods) is the agent's
+// own work under app/, drawn entirely from files the repository carries.
+//
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
